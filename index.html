@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aula 0: O Segredo dos Sons e o Nosso Método!</title>
+    
+    <style>
+        /* Importando fontes do Google */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+        /* Estilos específicos para a aula */
+        #apostila-aula-kids-0 { 
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            color: #3a3a3a;
+            line-height: 1.7; 
+            background-color: #ffffff;
+            padding: 25px; 
+            border: 1px solid #e0e0e0;
+            border-radius: 10px; 
+            margin-bottom: 20px; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        #apostila-aula-kids-0 h1 { 
+            color: #9b59b6; /* Roxo Mágico */
+            border-bottom: 4px solid #f1c40f; /* Amarelo */
+            padding-bottom: 15px;
+            font-size: 28px; 
+            margin-top: 0; 
+            margin-bottom: 30px;
+            text-align: center;
+            font-family: 'Fredoka One', cursive;
+            letter-spacing: 1px;
+        }
+
+        #apostila-aula-kids-0 h2 { 
+            color: #8e44ad; 
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 24px; 
+            border-bottom: 2px solid #d7bde2;
+            padding-bottom: 10px;
+            font-family: 'Fredoka One', cursive;
+        }
+
+        #apostila-aula-kids-0 h3 { 
+            color: #27ae60; 
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 20px; 
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        #apostila-aula-kids-0 h4 { 
+            color: #d35400; 
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 18px; 
+            font-weight: 600;
+        }
+
+        #apostila-aula-kids-0 table.vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08); 
+            font-size: 14px;
+            border-radius: 8px;
+            overflow: hidden; 
+        }
+
+        #apostila-aula-kids-0 .vocab-table th, 
+        #apostila-aula-kids-0 .vocab-table td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        #apostila-aula-kids-0 .vocab-table th {
+            background-color: #9b59b6;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        #apostila-aula-kids-0 .vocab-table tr:nth-child(even) {
+            background-color: #f5eef8; 
+        }
+
+        #apostila-aula-kids-0 .vocab-table tr:hover {
+            background-color: #e8daef;
+        }
+
+        #apostila-aula-kids-0 .nota-dica { 
+            background-color: #fff9c4; 
+            border-left: 5px solid #fbc02d; 
+            padding: 15px; 
+            margin: 20px 0; 
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        #apostila-aula-kids-0 .nota-dica h4 {
+            color: #f57f17;
+            margin-top: 0;
+            font-size: 17px; 
+            font-family: 'Fredoka One', cursive;
+        }
+
+        #apostila-aula-kids-0 .secao-pratica { 
+            background-color: #e8f8f5; 
+            border-left: 5px solid #1abc9c; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        #apostila-aula-kids-0 .secao-pratica h3 {
+            color: #16a085; 
+            margin-top: 0;
+            font-size: 20px; 
+            font-family: 'Fredoka One', cursive;
+        }
+
+        #apostila-aula-kids-0 code, 
+        #apostila-aula-kids-0 .ipa-symbol { 
+            background-color: #f0e6ff;
+            padding: 2px 6px; 
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            color: #8e44ad;
+            font-size: 0.95em;
+            border: 1px solid #d2b4de;
+        }
+
+        #apostila-aula-kids-0 .emoji-small { font-size: 1em; } 
+        #apostila-aula-kids-0 .emoji-medium { font-size: 1.3em; }
+        #apostila-aula-kids-0 .emoji-large { font-size: 1.6em; }
+
+        #apostila-aula-kids-0 .vocab-table .ipa-column {
+            font-family: 'Courier New', Courier, monospace;
+            color: #8e44ad; 
+            font-weight: bold;
+            font-size: 0.9em;
+            display: block; 
+            margin-bottom: 3px;
+            margin-top: 3px;
+        }
+        
+        #apostila-aula-kids-0 .ipa-phrase-block {
+            display: block; 
+            font-size: 0.85em;
+            margin-top: 4px; 
+            margin-bottom: 8px;
+        }
+        #apostila-aula-kids-0 .ipa-phrase-block code { 
+            background-color: #f0e6ff;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            color: #8e44ad;
+            border: 1px solid #d2b4de;
+        }
+
+        #apostila-aula-kids-0 .example-word {
+            font-weight: bold;
+            color: #8e44ad; 
+            font-size: 1.1em;
+        }
+        
+        #apostila-aula-kids-0 .translation-in-cell {
+            display: block;
+            font-size: 0.9em;
+            color: #555;
+            font-style: italic;
+            margin-top: 2px;
+            margin-bottom: 5px;
+        }
+
+        #apostila-aula-kids-0 .theme-intro-kids { 
+            background-color: #f4ecf7; 
+            border: 2px dashed #9b59b6; 
+            padding: 15px; 
+            margin-bottom: 25px; 
+            border-radius: 10px;
+            text-align: center;
+            font-style: italic;
+            font-size: 17px; 
+        }
+        #apostila-aula-kids-0 .theme-intro-kids p {
+            margin: 0;
+            color: #6c3483; 
+        }
+
+        /* BOTOES DE ÁUDIO */
+        #apostila-aula-kids-0 .btn-container {
+            white-space: nowrap;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* Botão Play Normal (Verde) */
+        #apostila-aula-kids-0 .play-btn { 
+            background-color: #2ecc71; /* Verde */
+            color: white !important; 
+            padding: 4px 10px; 
+            border: none;
+            border-radius: 20px; 
+            cursor: pointer;
+            font-size: 0.85em; 
+            margin-right: 5px; 
+            transition: background-color 0.2s;
+            display: inline-block; 
+        }
+        #apostila-aula-kids-0 .play-btn:hover {
+            background-color: #27ae60; 
+        }
+
+        /* Botão Play Lento (Laranja) */
+        #apostila-aula-kids-0 .slow-btn { 
+            background-color: #f39c12; 
+            color: white !important; 
+            padding: 4px 10px; 
+            border: none;
+            border-radius: 20px; 
+            cursor: pointer;
+            font-size: 0.85em; 
+            transition: background-color 0.2s;
+            display: inline-block; 
+        }
+        #apostila-aula-kids-0 .slow-btn:hover {
+            background-color: #e67e22; 
+        }
+
+        #apostila-aula-kids-0 .exercise-list {
+            list-style-type: none; 
+            padding-left: 0; 
+        }
+
+        #apostila-aula-kids-0 .exercise-list li {
+            margin-bottom: 15px;
+            padding-left: 25px; 
+            position: relative;
+        }
+
+        #apostila-aula-kids-0 .exercise-list li::before {
+            content: "🔑"; 
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+
+        #apostila-aula-kids-0 p, 
+        #apostila-aula-kids-0 ul, 
+        #apostila-aula-kids-0 ol,
+        #apostila-aula-kids-0 li {
+            margin: 0 0 1em 0; 
+            padding: 0; 
+            font-size: 1em; 
+            line-height: 1.7; 
+        }
+        #apostila-aula-kids-0 ul ul, 
+        #apostila-aula-kids-0 ol ol { 
+            margin-left: 20px; 
+            margin-top: 0.5em; 
+        }
+        #apostila-aula-kids-0 .exercise-list {
+             margin-left: 0; 
+        }
+
+        #apostila-aula-kids-0 .character-portuguese-phonetics {
+            font-size: 0.9em; 
+            color: #2E7D32;
+            font-family: 'Poppins', sans-serif;
+            font-style: italic;
+            display: block; 
+            margin-top: 2px; 
+            margin-bottom: 2px; 
+        }
+        
+        #apostila-aula-kids-0 .vocab-table td .character-portuguese-phonetics {
+            display: block;
+            margin-bottom: 3px;
+        }
+        
+        #apostila-aula-kids-0 .teaching-section {
+            background-color: #eaf2f8;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        #apostila-aula-kids-0 .teaching-section h3 {
+            color: #2980b9;
+            margin-top: 0;
+            font-family: 'Fredoka One', cursive;
+        }
+        
+        /* Estilos específicos para a tabela do alfabeto (Section) */
+        #apostila-aula-kids-0 .ipa-table-section {
+            background-color: #d7bde2;
+            font-weight: bold;
+            text-align: center;
+            color: #4a235a;
+        }
+        
+        #apostila-aula-kids-0 .tip-text {
+            display: block;
+            font-size: 0.85em;
+            color: #e67e22;
+            font-style: italic;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="apostila-aula-kids-0">
+    
+    <h1><span class="emoji-large">🔮</span> Aula 0: O Segredo dos Sons e o Nosso Método! <span class="emoji-large">🎼</span></h1>
+
+    <!-- 1. METODOLOGIA -->
+    <div class="theme-intro-kids">
+        <p>Bem-vindo à família <strong>Casa Bilíngue Kids</strong>! 🏠 Se você está aqui, é porque deseja abrir as portas do mundo para o seu filho. E a melhor notícia é: você não precisa ser um professor de inglês para isso!</p>
+    </div>
+
+    <div class="teaching-section">
+        <h3><span class="emoji-medium">🎯</span> Como Aprendemos Aqui?</h3>
+        <p>Você se lembra de como seu filho aprendeu a falar português? Ele não estudou gramática quando bebê, certo? Ele aprendeu <strong>ouvindo, repetindo e brincando</strong>. É assim que vamos fazer com o inglês!</p>
+        <p><strong>Nossa Metodologia:</strong></p>
+        <ul style="padding-left: 20px;">
+            <li><strong>Aquisição Natural:</strong> As crianças são esponjinhas! Elas aprendem através da imersão e da repetição constante, sem regras complicadas de gramática. O foco é na comunicação.</li>
+            <li><strong>Pais e Filhos Juntos:</strong> Este material foi feito para ser usado em dupla. Você aprende junto com seu filho, criando momentos de conexão e carinho. O pai/mãe participa ativamente!</li>
+            <li><strong>Muito Mais que Aulas:</strong> Cada capítulo é uma aventura! Temos atividades complementares de pintura 🎨, desenho ✏️, ligar pontos, atividades de recorte e muitas brincadeiras ativas.</li>
+            <li><strong>Repetição é a Chave:</strong> Não tenha medo de repetir as frases várias vezes. É assim que o cérebro fixa o novo idioma.</li>
+            <li><strong>Sem Pressão:</strong> O objetivo é se divertir. Se a criança estiver se divertindo, ela está aprendendo!</li>
+        </ul>
+    </div>
+
+    <!-- 2. O ALFABETO FONÉTICO (IPA) -->
+    <h2><span class="emoji-medium">🗣️</span> O Segredo dos Sons (IPA)</h2>
+    <p>Você viu uns símbolos estranhos como <code>/kæt/</code> nas nossas aulas? Isso é o <strong>IPA (Alfabeto Fonético Internacional)</strong>. Ele é o mapa do tesouro para a pronúncia perfeita! Cada símbolo representa um som exato. Abaixo está a tabela completa para você consultar sempre que precisar.</p>
+
+    <div class="nota-dica">
+        <h4><span class="emoji-small">💡</span> Por que aprender isso?</h4>
+        <p>As letras em inglês enganam! O "A" de "Cat" não tem o mesmo som do "A" de "Car". Com o IPA, você nunca mais terá dúvida de como falar uma palavra, mesmo que nunca a tenha ouvido antes.</p>
+    </div>
+
+    <table class="vocab-table">
+        <thead>
+            <tr>
+                <th>Símbolo IPA</th>
+                <th>Som Parecido em Português</th>
+                <th>Exemplo</th>
+                <th>Pronúncia</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td colspan="4" class="ipa-table-section">Vogais (Vowels)</td></tr>
+            <tr>
+                <td><code class="ipa-column">/iː/</code></td>
+                <td>"i" longo e sorridente (iiii)</td>
+                <td><span class="example-word">See</span> (Ver)</td>
+                <td><div class="btn-container"><button onclick="speak('See')" class="play-btn">▶️</button><button onclick="speak('See', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ɪ/</code></td>
+                <td>"i" curto e relaxado (quase um Ê)</td>
+                <td><span class="example-word">Sit</span> (Sentar)</td>
+                <td><div class="btn-container"><button onclick="speak('Sit')" class="play-btn">▶️</button><button onclick="speak('Sit', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/e/ ou /ɛ/</code></td>
+                <td>"é" aberto (como em café)</td>
+                <td><span class="example-word">Bed</span> (Cama)</td>
+                <td><div class="btn-container"><button onclick="speak('Bed')" class="play-btn">▶️</button><button onclick="speak('Bed', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/æ/</code></td>
+                <td>"é-a" (boca bem aberta)</td>
+                <td><span class="example-word">Cat</span> (Gato)</td>
+                <td><div class="btn-container"><button onclick="speak('Cat')" class="play-btn">▶️</button><button onclick="speak('Cat', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ɑː/</code></td>
+                <td>"a" longo e aberto (como em pá)</td>
+                <td><span class="example-word">Father</span> (Pai)</td>
+                <td><div class="btn-container"><button onclick="speak('Father')" class="play-btn">▶️</button><button onclick="speak('Father', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ɒ/ ou /ɔ/</code></td>
+                <td>"ó" aberto e curto (como em pó)</td>
+                <td><span class="example-word">Hot</span> (Quente)</td>
+                <td><div class="btn-container"><button onclick="speak('Hot')" class="play-btn">▶️</button><button onclick="speak('Hot', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ɔː/</code></td>
+                <td>"ó" longo e arredondado</td>
+                <td><span class="example-word">Door</span> (Porta)</td>
+                <td><div class="btn-container"><button onclick="speak('Door')" class="play-btn">▶️</button><button onclick="speak('Door', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ʊ/</code></td>
+                <td>"u" curto e relaxado</td>
+                <td><span class="example-word">Book</span> (Livro)</td>
+                <td><div class="btn-container"><button onclick="speak('Book')" class="play-btn">▶️</button><button onclick="speak('Book', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/uː/</code></td>
+                <td>"u" longo com biquinho</td>
+                <td><span class="example-word">Blue</span> (Azul)</td>
+                <td><div class="btn-container"><button onclick="speak('Blue')" class="play-btn">▶️</button><button onclick="speak('Blue', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ʌ/</code></td>
+                <td>"ã" curto e seco (como em cama)</td>
+                <td><span class="example-word">Cup</span> (Xícara)</td>
+                <td><div class="btn-container"><button onclick="speak('Cup')" class="play-btn">▶️</button><button onclick="speak('Cup', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/ɜːr/ ou /ɝ/</code></td>
+                <td>"er" enrolado (caipira)</td>
+                <td><span class="example-word">Bird</span> (Pássaro)</td>
+                <td><div class="btn-container"><button onclick="speak('Bird')" class="play-btn">▶️</button><button onclick="speak('Bird', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ə/</code></td>
+                <td>"a" fraco (Schwa)</td>
+                <td><span class="example-word">About</span> (Sobre)</td>
+                <td><div class="btn-container"><button onclick="speak('About')" class="play-btn">▶️</button><button onclick="speak('About', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+
+            <tr><td colspan="4" class="ipa-table-section">Ditongos (Diphthongs)</td></tr>
+            <tr>
+                <td><code class="ipa-column">/eɪ/</code></td>
+                <td>"ei" (como em lei)</td>
+                <td><span class="example-word">Say</span> (Dizer)</td>
+                <td><div class="btn-container"><button onclick="speak('Say')" class="play-btn">▶️</button><button onclick="speak('Say', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/aɪ/</code></td>
+                <td>"ai" (como em pai)</td>
+                <td><span class="example-word">My</span> (Meu)</td>
+                <td><div class="btn-container"><button onclick="speak('My')" class="play-btn">▶️</button><button onclick="speak('My', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ɔɪ/</code></td>
+                <td>"ói" (como em boi)</td>
+                <td><span class="example-word">Boy</span> (Menino)</td>
+                <td><div class="btn-container"><button onclick="speak('Boy')" class="play-btn">▶️</button><button onclick="speak('Boy', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/oʊ/</code></td>
+                <td>"ou" (como em vou)</td>
+                <td><span class="example-word">Go</span> (Ir)</td>
+                <td><div class="btn-container"><button onclick="speak('Go')" class="play-btn">▶️</button><button onclick="speak('Go', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/aʊ/</code></td>
+                <td>"au" (como em mau)</td>
+                <td><span class="example-word">Now</span> (Agora)</td>
+                <td><div class="btn-container"><button onclick="speak('Now')" class="play-btn">▶️</button><button onclick="speak('Now', true)" class="slow-btn">🐢</button></div></td>
+            </tr>
+
+            <tr><td colspan="4" class="ipa-table-section">Consoantes (Consonants)</td></tr>
+             <tr>
+                <td><code class="ipa-column">/p/, /b/</code></td>
+                <td>Iguais ao português</td>
+                <td><span class="example-word">Pen, Ball</span></td>
+                <td><div class="btn-container"><button onclick="speak('Pen, Ball')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/t/, /d/</code></td>
+                <td>Iguais ao português</td>
+                <td><span class="example-word">Tea, Dog</span></td>
+                <td><div class="btn-container"><button onclick="speak('Tea, Dog')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/k/, /g/</code></td>
+                <td>Iguais ao português</td>
+                <td><span class="example-word">Cat, Go</span></td>
+                <td><div class="btn-container"><button onclick="speak('Cat, Go')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/f/, /v/</code></td>
+                <td>Iguais ao português</td>
+                <td><span class="example-word">Fun, Van</span></td>
+                <td><div class="btn-container"><button onclick="speak('Fun, Van')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/s/, /z/</code></td>
+                <td>Iguais ao português</td>
+                <td><span class="example-word">See, Zoo</span></td>
+                <td><div class="btn-container"><button onclick="speak('See, Zoo')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/m/, /n/</code></td>
+                <td>Iguais ao português</td>
+                <td><span class="example-word">Man, No</span></td>
+                <td><div class="btn-container"><button onclick="speak('Man, No')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ʃ/</code></td>
+                <td>Som de "x" (xícara)</td>
+                <td><span class="example-word">She</span> (Ela)</td>
+                <td><div class="btn-container"><button onclick="speak('She')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ʒ/</code></td>
+                <td>Som de "j" (janela)</td>
+                <td><span class="example-word">Vision</span> (Visão)</td>
+                <td><div class="btn-container"><button onclick="speak('Vision')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/h/</code></td>
+                <td>Suspiro forte (R de Rato)</td>
+                <td><span class="example-word">Hello</span> (Olá)</td>
+                <td><div class="btn-container"><button onclick="speak('Hello')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ŋ/</code></td>
+                <td>Som de "nh" (final)</td>
+                <td><span class="example-word">Sing</span> (Cantar)</td>
+                <td><div class="btn-container"><button onclick="speak('Sing')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/l/</code></td>
+                <td>Língua no céu da boca</td>
+                <td><span class="example-word">Love</span> (Amor)</td>
+                <td><div class="btn-container"><button onclick="speak('Love')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/r/</code></td>
+                <td>"R" caipira (enrolado)</td>
+                <td><span class="example-word">Red</span> (Vermelho)</td>
+                <td><div class="btn-container"><button onclick="speak('Red')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/w/</code></td>
+                <td>Som de "u" (água)</td>
+                <td><span class="example-word">Wet</span> (Molhado)</td>
+                <td><div class="btn-container"><button onclick="speak('Wet')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/j/</code></td>
+                <td>Som de "i" (iogurte)</td>
+                <td><span class="example-word">Yes</span> (Sim)</td>
+                <td><div class="btn-container"><button onclick="speak('Yes')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/tʃ/</code></td>
+                <td>Som de "tch" (tchau)</td>
+                <td><span class="example-word">Chair</span> (Cadeira)</td>
+                <td><div class="btn-container"><button onclick="speak('Chair')" class="play-btn">▶️</button></div></td>
+            </tr>
+             <tr>
+                <td><code class="ipa-column">/dʒ/</code></td>
+                <td>Som de "dj" (dia - sotaque)</td>
+                <td><span class="example-word">Jump</span> (Pular)</td>
+                <td><div class="btn-container"><button onclick="speak('Jump')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/θ/</code></td>
+                <td>Língua entre os dentes (sopro)</td>
+                <td><span class="example-word">Think</span> (Pensar)</td>
+                <td><div class="btn-container"><button onclick="speak('Think')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><code class="ipa-column">/ð/</code></td>
+                <td>Língua entre os dentes (vibra)</td>
+                <td><span class="example-word">This</span> (Isto)</td>
+                <td><div class="btn-container"><button onclick="speak('This')" class="play-btn">▶️</button></div></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 3. O ALFABETO EM INGLÊS (COMPLETO A-Z) -->
+    <h2><span class="emoji-medium">🅰️</span> O ABC em Inglês (The Alphabet)</h2>
+    <p>Vamos aprender o nome de TODAS as letras! Use as dicas para lembrar.</p>
+
+    <table class="vocab-table">
+        <thead>
+            <tr>
+                <th>Letra</th>
+                <th>Pronúncia e Dica</th>
+                <th>Exemplo</th>
+                <th>Áudio</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td colspan="4" class="ipa-table-section">Vogais (Vowels)</td></tr>
+            <tr>
+                <td><strong>A a</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÊI)</span><br><span class="tip-text">Dica: "Ei, psiu!"</span></td>
+                <td>Apple</td>
+                <td><div class="btn-container"><button onclick="speak('A. Apple')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>E e</strong></td>
+                <td><span class="character-portuguese-phonetics">(Í)</span><br><span class="tip-text">Dica: Sorriso "Íiii"</span></td>
+                <td>Elephant</td>
+                <td><div class="btn-container"><button onclick="speak('E. Elephant')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>I i</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÁI)</span><br><span class="tip-text">Dica: "Ai, doeu!"</span></td>
+                <td>Ice Cream</td>
+                <td><div class="btn-container"><button onclick="speak('I. Ice Cream')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>O o</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÔU)</span><br><span class="tip-text">Dica: "Ou isso ou aquilo"</span></td>
+                <td>Orange</td>
+                <td><div class="btn-container"><button onclick="speak('O. Orange')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>U u</strong></td>
+                <td><span class="character-portuguese-phonetics">(IÚ)</span><br><span class="tip-text">Dica: Banda <strong>U2</strong></span></td>
+                <td>Umbrella</td>
+                <td><div class="btn-container"><button onclick="speak('U. Umbrella')" class="play-btn">▶️</button></div></td>
+            </tr>
+            
+            <tr><td colspan="4" class="ipa-table-section">Consoantes (Consonants)</td></tr>
+            <tr>
+                <td><strong>B b</strong></td>
+                <td><span class="character-portuguese-phonetics">(BÍ)</span></td>
+                <td>Ball</td>
+                <td><div class="btn-container"><button onclick="speak('B. Ball')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>C c</strong></td>
+                <td><span class="character-portuguese-phonetics">(SÍ)</span></td>
+                <td>Cat</td>
+                <td><div class="btn-container"><button onclick="speak('C. Cat')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>D d</strong></td>
+                <td><span class="character-portuguese-phonetics">(DÍ)</span><br><span class="tip-text">Dica: O <strong>DJ</strong> (Dee Jay)</span></td>
+                <td>Dog</td>
+                <td><div class="btn-container"><button onclick="speak('D. Dog')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>F f</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÉF)</span></td>
+                <td>Fish</td>
+                <td><div class="btn-container"><button onclick="speak('F. Fish')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>G g</strong></td>
+                <td><span class="character-portuguese-phonetics">(DJÍ)</span></td>
+                <td>Girl</td>
+                <td><div class="btn-container"><button onclick="speak('G. Girl')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>H h</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÊITCH)</span><br><span class="tip-text">Dica: Canal <strong>HBO</strong></span></td>
+                <td>House</td>
+                <td><div class="btn-container"><button onclick="speak('H. House')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>J j</strong></td>
+                <td><span class="character-portuguese-phonetics">(DJÊI)</span><br><span class="tip-text">Dica: O <strong>DJ</strong> (Dee Jay)</span></td>
+                <td>Jump</td>
+                <td><div class="btn-container"><button onclick="speak('J. Jump')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>K k</strong></td>
+                <td><span class="character-portuguese-phonetics">(KÊI)</span><br><span class="tip-text">Dica: <strong>K.O.</strong> (Kay Oh)</span></td>
+                <td>Kite</td>
+                <td><div class="btn-container"><button onclick="speak('K. Kite')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>L l</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÉL)</span></td>
+                <td>Lion</td>
+                <td><div class="btn-container"><button onclick="speak('L. Lion')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>M m</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÉM)</span></td>
+                <td>Monkey</td>
+                <td><div class="btn-container"><button onclick="speak('M. Monkey')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>N n</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÉN)</span></td>
+                <td>Nose</td>
+                <td><div class="btn-container"><button onclick="speak('N. Nose')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>P p</strong></td>
+                <td><span class="character-portuguese-phonetics">(PÍ)</span></td>
+                <td>Pig</td>
+                <td><div class="btn-container"><button onclick="speak('P. Pig')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>Q q</strong></td>
+                <td><span class="character-portuguese-phonetics">(KIÚ)</span></td>
+                <td>Queen</td>
+                <td><div class="btn-container"><button onclick="speak('Q. Queen')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>R r</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÁR)</span></td>
+                <td>Rabbit</td>
+                <td><div class="btn-container"><button onclick="speak('R. Rabbit')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>S s</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÉS)</span></td>
+                <td>Sun</td>
+                <td><div class="btn-container"><button onclick="speak('S. Sun')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>T t</strong></td>
+                <td><span class="character-portuguese-phonetics">(TÍ)</span></td>
+                <td>Tiger</td>
+                <td><div class="btn-container"><button onclick="speak('T. Tiger')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>V v</strong></td>
+                <td><span class="character-portuguese-phonetics">(VÍ)</span></td>
+                <td>Van</td>
+                <td><div class="btn-container"><button onclick="speak('V. Van')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>W w</strong></td>
+                <td><span class="character-portuguese-phonetics">(DÂ-BOL-IÚ)</span><br><span class="tip-text">Dica: Banda <strong>Double You</strong></span></td>
+                <td>Water</td>
+                <td><div class="btn-container"><button onclick="speak('W. Water')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>X x</strong></td>
+                <td><span class="character-portuguese-phonetics">(ÉKS)</span><br><span class="tip-text">Dica: <strong>X</strong>-Men</span></td>
+                <td>Box</td>
+                <td><div class="btn-container"><button onclick="speak('X. Box')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>Y y</strong></td>
+                <td><span class="character-portuguese-phonetics">(UÁI)</span><br><span class="tip-text">Dica: "Uai sô!" (Mineiro)</span></td>
+                <td>Yellow</td>
+                <td><div class="btn-container"><button onclick="speak('Y. Yellow')" class="play-btn">▶️</button></div></td>
+            </tr>
+            <tr>
+                <td><strong>Z z</strong></td>
+                <td><span class="character-portuguese-phonetics">(ZÍ)</span></td>
+                <td>Zebra</td>
+                <td><div class="btn-container"><button onclick="speak('Z. Zebra')" class="play-btn">▶️</button></div></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="secao-pratica">
+        <h3><span class="emoji-medium">🎵</span> Atividade: Vamos Cantar?</h3>
+        <p>A melhor maneira de decorar o alfabeto é cantando! Vamos tentar?</p>
+        <div class="dialogue" style="text-align: center;">
+            <p><strong>A B C D E F G</strong></p>
+            <p><strong>H I J K L M N O P</strong></p>
+            <p><strong>Q R S ... T U V</strong></p>
+            <p><strong>W X ... Y and Z</strong></p>
+            <p><em>Now I know my A B Cs, next time won't you sing with me?</em></p>
+            <div class="btn-container">
+                <button onclick="speak('A B C D E F G, H I J K L M N O P, Q R S, T U V, W X, Y and Z. Now I know my A B Cs, next time won\'t you sing with me?')" class="play-btn">▶️ Tocar Música (Falar)</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Script para fazer o botão de áudio Inline funcionar -->
+<script>
+    function speak(text, slow = false) {
+        if ('speechSynthesis' in window) {
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            if (slow) {
+                utterance.rate = 0.6; // Velocidade mais lenta
+            } else {
+                utterance.rate = 1; // Velocidade normal
+            }
+            
+            // Tenta selecionar uma voz em inglês
+            const voices = window.speechSynthesis.getVoices();
+            const enVoice = voices.find(v => v.lang.startsWith('en-'));
+            if (enVoice) {
+                utterance.voice = enVoice;
+            }
+
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Seu navegador não suporta áudio nativo. Tente usar o Google Chrome.");
+        }
+    }
+
+    // Carrega as vozes (necessário para alguns navegadores)
+    window.speechSynthesis.onvoiceschanged = () => {
+        window.speechSynthesis.getVoices();
+    };
+</script>
+
+</body>
+</html>
